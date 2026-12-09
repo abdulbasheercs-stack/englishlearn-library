@@ -1,1 +1,9 @@
-
+[
+  {
+    "id": "book_01_secrets_we_leave_behind",
+    "title": "The Secrets We Leave Behind",
+    "category": "Fictional Stories",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/images/secrets_cover.jpg",
+    "bookJsonUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/books/secrets_we_leave_behind.json"
+  }
+]
