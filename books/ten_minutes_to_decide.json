@@ -1,0 +1,457 @@
+{
+  "id": "book_02_ten_minutes_to_decide",
+  "title": "Ten Minutes to Decide",
+  "subtitle": "Three Suspenseful Stories of Quick Choices & Quiet Courage",
+  "category": "Fictional Stories",
+  "bandLevel": "Band 7.5 - 9",
+  "author": "Lexicon Editorial Press",
+  "readMinutes": 18,
+  "coverImageUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/images/tenmin_cover.jpg",
+  "coverDescription": "A stranger's bag. A lost wallet. A wrong number at midnight. Three ordinary people get only ten minutes to decide, and one calm choice changes everything.",
+  "learningLesson": "Good decisions under pressure come from calm thinking, not fear. When time is short, the right question and an honest heart matter more than speed.",
+  "highlights": [
+    {
+      "phrase": "left unattended",
+      "type": "collocation",
+      "meaning": "Left alone with nobody watching or looking after it. This phrase is common in safety signs about bags, cars and children.",
+      "telugu": "గమనించకుండా వదిలేసిన",
+      "hindi": "हिन्दी: बिना निगरानी छोड़ा हुआ / اردو: بغیر نگرانی چھوڑا ہوا (Roman: Bina nigrani chhoda hua - jis cheez ko koi dekh ya sambhal na raha ho)",
+      "example": "1) Unattended bags at the airport are removed by security.\n2) The toddler was left unattended for only a moment, but it frightened everyone."
+    },
+    {
+      "phrase": "weigh up the options",
+      "type": "phrasal verb",
+      "meaning": "To think carefully about the good and bad points of each choice before deciding. It is used when the decision is important.",
+      "telugu": "ఎంపికలను బేరీజు వేయడం",
+      "hindi": "हिन्दी: विकल्पों को तौलना / اردو: اختیارات کو تولنا (Roman: Vikalpon ko taulna - har raaste ke fayde aur nuksaan sochna)",
+      "example": "1) Karthik weighed up his options before approaching the constable.\n2) She weighed up the two job offers and chose the one closer to her family."
+    },
+    {
+      "phrase": "break into a cold sweat",
+      "type": "idiom",
+      "meaning": "To suddenly feel very afraid or nervous, so that your body feels cold and wet. It describes sudden fear.",
+      "telugu": "భయంతో చెమటలు పట్టడం",
+      "hindi": "हिन्दी: डर से पसीना छूट जाना / اردو: ڈر سے پسینہ چھوٹ جانا (Roman: Darr se paseena chhoot jaana - achanak bahut ghabra jaana)",
+      "example": "1) He broke into a cold sweat when the phone rang inside the stranger's bag.\n2) I broke into a cold sweat when I realised I had left my passport at home."
+    },
+    {
+      "phrase": "against the clock",
+      "type": "idiom",
+      "meaning": "Trying to finish something very quickly because there is almost no time left. It shows time pressure.",
+      "telugu": "సమయంతో పోటీ పడుతూ",
+      "hindi": "हिन्दी: समय से होड़ में / اردو: وقت کے ساتھ دوڑ میں (Roman: Waqt ke saath daud - kam waqt mein kaam poora karna)",
+      "example": "1) The doctors were working against the clock to save the patient.\n2) We raced against the clock to submit the project before midnight."
+    },
+    {
+      "phrase": "come across",
+      "type": "phrasal verb",
+      "meaning": "To find or meet something or someone by chance. You were not searching for it.",
+      "telugu": "అనుకోకుండా దొరకడం",
+      "hindi": "हिन्दी: संयोग से मिल जाना / اردو: اتفاق سے مل جانا (Roman: Ittefaq se mil jaana - bina dhoondhe achanak mil jaana)",
+      "example": "1) Sana came across a leather wallet under the café table.\n2) I came across my old school photographs while cleaning the cupboard."
+    },
+    {
+      "phrase": "put someone on the spot",
+      "type": "idiom",
+      "meaning": "To ask someone a difficult question suddenly so that they feel uncomfortable. It is often used when a person cannot easily answer.",
+      "telugu": "ఎవరినైనా ఇరకాటంలో పెట్టడం",
+      "hindi": "हिन्दी: किसी को मुश्किल में डाल देना / اردو: کسی کو مشکل میں ڈال دینا (Roman: Kisi ko mushkil mein daal dena - achanak mushkil sawaal poochkar pareshaan karna)",
+      "example": "1) Sana politely put the stranger on the spot with a simple question.\n2) The reporter put the minister on the spot by asking about the missing funds."
+    },
+    {
+      "phrase": "ring true",
+      "type": "idiom",
+      "meaning": "To sound honest and believable. If something rings true, you feel it matches the facts.",
+      "telugu": "నమ్మదగినదిగా అనిపించడం",
+      "hindi": "हिन्दी: सच्चा लगना / اردو: سچا لگنا (Roman: Sachcha lagna - baat par bharosa hona)",
+      "example": "1) His story did not ring true because he could not answer a basic question.\n2) The witness's account rang true, so the police believed her."
+    },
+    {
+      "phrase": "a hidden agenda",
+      "type": "collocation",
+      "meaning": "A secret reason behind someone's actions. The person pretends to want one thing but really wants another.",
+      "telugu": "రహస్య ఉద్దేశం",
+      "hindi": "हिन्दी: छिपा हुआ मकसद / اردو: چھپا ہوا مقصد (Roman: Chhupa hua maqsad - dikhawe ke peeche asli iraada)",
+      "example": "1) Kishore's friendly smile hid a dangerous agenda.\n2) Be careful with people who offer free help but seem to have a hidden agenda."
+    },
+    {
+      "phrase": "keep a level head",
+      "type": "idiom",
+      "meaning": "To stay calm and think clearly in a difficult or frightening situation. It describes calm control.",
+      "telugu": "నిబ్బరంగా ఉండటం",
+      "hindi": "हिन्दी: ठंडे दिमाग से काम लेना / اردو: ٹھنڈے دماغ سے کام لینا (Roman: Thande dimaag se kaam lena - musibat mein ghabraye bina sochna)",
+      "example": "1) Arjun kept a level head while the old woman spoke in panic.\n2) In an emergency, the best leaders keep a level head."
+    },
+    {
+      "phrase": "raise the alarm",
+      "type": "collocation",
+      "meaning": "To warn other people about danger so that they can act quickly. The alarm can be a shout, a call or a siren.",
+      "telugu": "ప్రమాదం గురించి హెచ్చరించడం",
+      "hindi": "हिन्दी: खतरे की चेतावनी देना / اردو: خطرے سے خبردار کرنا (Roman: Khatre ki chetavni dena - doosron ko samay par aagah karna)",
+      "example": "1) The security guard raised the alarm as soon as he saw the smoke.\n2) Imran called the emergency number to raise the alarm."
+    },
+    {
+      "phrase": "in the nick of time",
+      "type": "idiom",
+      "meaning": "Just before it is too late. Something good happens at the last possible moment.",
+      "telugu": "సరిగ్గా సమయానికే",
+      "hindi": "हिन्दी: ठीक वक्त पर / اردو: عین وقت پر (Roman: Theek waqt par - der hone se bilkul pehle)",
+      "example": "1) The fire engine arrived in the nick of time.\n2) She caught the bus in the nick of time and reached the exam hall."
+    },
+    {
+      "phrase": "a blessing in disguise",
+      "type": "idiom",
+      "meaning": "Something that seems bad at first but later turns out to be good. The good result is not clear at the beginning.",
+      "telugu": "కష్టంలో దాగిన మేలు",
+      "hindi": "हिन्दी: बुरे में छिपी भलाई / اردو: برائی میں چھپی بھلائی (Roman: Bure mein chhupi bhalai - jo cheez pehle buri lagi, baad mein achhi nikli)",
+      "example": "1) Missing that train turned out to be a blessing in disguise.\n2) Losing the first job was a blessing in disguise because it led to a better one."
+    }
+  ],
+  "chapters": [
+    {
+      "chapterNumber": 1,
+      "title": "The Bag on Platform 2",
+      "chapterImageUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/images/tenmin_ch1.jpg",
+      "learningLesson": "Calm judgement is stronger than fear. When you cannot know the truth, choose the action that keeps everyone safe until you can.",
+      "pages": [
+        {
+          "heading": "The Train He Missed",
+          "paragraphs": [
+            "Karthik reached Kurnool City station at 9:51 p.m., just in time to watch the night express pull away.",
+            "He ran along Platform 2 anyway. The last carriage slid into the darkness.",
+            "He had an interview in Hyderabad at nine the next morning. The next train would not leave until the early hours, and a delay could cost him the job.",
+            "He dropped onto a steel bench and checked his phone. 9:54.",
+            "That was when a man in a crumpled grey shirt hurried towards him, breathing hard. He carried a black bag in both arms like a sleeping child.",
+            "“Please, brother, ten minutes,” the man said. “Only ten minutes. Watch this bag. I will come back.”",
+            "“Wait, who are you? I cannot—”",
+            "But the man had already placed the bag beside him and vanished into the crowd near the ticket counter.",
+            "Karthik stared at the bag. Then he stared at the clock above the platform. 9:56."
+          ],
+          "keyTip": "A short, exact time such as '9:56' builds tension. In IELTS Writing Task 1 and Speaking Part 2, precise details make a story more believable."
+        },
+        {
+          "heading": "Ten Minutes",
+          "paragraphs": [
+            "At first, Karthik told himself it was harmless. People forgot things at railway stations every day.",
+            "But an announcement echoed overhead: “Passengers are advised not to leave luggage unattended. Report any unclaimed bag to the nearest police officer.”",
+            "A lingering suspicion tightened in his chest. Why had the man chosen him? Why the hurry? Why not simply carry the bag?",
+            "He weighed up his options. He could walk away and pretend it was not his problem. He could open the zip and look inside. Or he could report it.",
+            "Walking away felt cowardly. Opening it felt reckless. Anything could be inside.",
+            "9:59.",
+            "Then, from deep inside the bag, a phone began to ring.",
+            "It rang once. Twice. Seven times. Then it stopped, and a second later it started again.",
+            "Someone, somewhere, was desperate to reach the owner.",
+            "Karthik broke into a cold sweat. Every second made the choice heavier."
+          ],
+          "keyTip": "Use 'weigh up the options' when you compare choices before deciding. It sounds more natural and precise than 'think about the choices'."
+        },
+        {
+          "heading": "The Decision",
+          "imageUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/images/tenmin_ch1_p3.jpg",
+          "paragraphs": [
+            "At 10:03, Karthik made his decision. He would not run, and he would not open the bag alone.",
+            "He lifted the strap carefully, as if it were made of glass, and walked towards the constable standing near the ticket office.",
+            "“Sir,” he said, keeping his voice steady, “a man left this bag with me ten minutes ago. He promised to return. I do not know what is inside, but I think it should be checked properly.”",
+            "Constable Anwar studied him for a moment, then nodded. “You did well not to open it. Put it here.”",
+            "As they set the bag on a table, the phone rang again.",
+            "The constable unzipped it slowly. Inside lay a cloth pouch bundled with rubber bands, a thick hospital file stamped ICU Admission, and the ringing phone.",
+            "He answered on speaker.",
+            "“Hello? Mr Ramesh?” a woman's voice said, urgent and tired. “This is Lakshmi Care Hospital. Your daughter's surgery deposit must be paid before eleven tonight, otherwise we must give the operating slot to another patient. Are you on your way?”",
+            "The constable looked at Karthik. Karthik looked at the clock. 10:06."
+          ],
+          "keyTip": "A red herring is a misleading clue. Here, the unattended bag makes the reader fear something dangerous, but the real danger is lost time."
+        },
+        {
+          "heading": "The Man Who Ran Back",
+          "paragraphs": [
+            "At 10:09, a figure came sprinting along the platform, shirt soaked with sweat. It was the man in the grey shirt.",
+            "“My bag!” he shouted, then stopped dead when he saw the constable. His face turned pale.",
+            "“Sir, I can explain,” he gasped. “I am Ramesh. The washroom was locked and there was a long queue. I could not carry the money inside. Someone robbed me at this station last month.”",
+            "“Describe what is in the bag,” the constable said.",
+            "“Money from selling my small plot, ₹1,80,000, tied with two rubber bands. And my daughter Sowmya's file. She needs surgery tonight.”",
+            "The constable counted the money in front of everyone. Every rupee was there.",
+            "Ramesh turned to Karthik, tears in his eyes. “I chose you because you looked like someone who had also missed something important.”",
+            "Karthik laughed weakly. “I missed a train.”",
+            "“Then it was the right train to miss,” Ramesh said.",
+            "Constable Anwar called the control room. A patrol vehicle arrived within minutes. By 10:48, the deposit was paid.",
+            "Karthik missed his interview the next morning. But three weeks later, a message arrived from an unknown number: “Sowmya is walking again. Thank you for choosing the right ten minutes.”"
+          ],
+          "keyTip": "'Looked like someone who had also missed something important' is a strong way to show empathy in storytelling. Use emotional comparison to connect two characters."
+        }
+      ]
+    },
+    {
+      "chapterNumber": 2,
+      "title": "The Wallet with Something Extra",
+      "chapterImageUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/images/tenmin_ch2.jpg",
+      "learningLesson": "Honesty is tested when nobody is watching. A careful question can protect the truth better than a quick assumption.",
+      "pages": [
+        {
+          "heading": "A Forgotten Wallet",
+          "paragraphs": [
+            "At 4:48 on a Friday afternoon, Sana Fatima came across a brown leather wallet under a table at Brew Lane Café.",
+            "She was a junior accountant, and she trusted numbers more than people. But she also knew that someone, somewhere, was missing this wallet badly.",
+            "She opened it carefully. Inside were a driving licence in the name of Hanumantha Rao, aged 71, ₹3,200 in cash, a pharmacy receipt, and a business card for Kishore Reddy, Managing Partner.",
+            "Tucked behind the card was a small yellow note in shaky handwriting.",
+            "“If this wallet is lost, please call my daughter Lavanya. Do NOT give it to Kishore, even if he says I sent him.”",
+            "A phone number was written below.",
+            "Sana read the note twice. A cold feeling settled in her stomach."
+          ],
+          "keyTip": "Notice the contrast between a harmless object (a wallet) and a serious warning (the note). Unexpected details create suspense without any violence."
+        },
+        {
+          "heading": "Five Minutes to Closing",
+          "paragraphs": [
+            "The café manager approached her table. “Madam, we close the lost-and-found drawer at five. After that, the owner must come tomorrow.”",
+            "“Give me a few minutes,” Sana said.",
+            "She dialled the number on the note. It rang and rang. Then voicemail.",
+            "“Hello, Lavanya? My name is Sana. I found your father's wallet at Brew Lane Café. Please call me back quickly.”",
+            "4:54.",
+            "The door opened, and a well-dressed man in a cream blazer walked in. He scanned the room, then smiled and headed straight for Sana's table.",
+            "“Good evening, madam. I think you found my partner's wallet. He just called me. I am Kishore Reddy.”",
+            "He placed a business card on the table. It matched the one in the wallet.",
+            "His smile was perfect. Too perfect.",
+            "Something about his story did not ring true. Hanumantha Rao had called Kishore, but his own note said never to trust him."
+          ],
+          "keyTip": "'Did not ring true' is a useful idiom for explaining doubt. In IELTS Speaking, use it to describe stories, excuses or news you did not believe."
+        },
+        {
+          "heading": "A Careful Question",
+          "imageUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/images/tenmin_ch2_p3.jpg",
+          "paragraphs": [
+            "Sana stood up slowly, holding the wallet against her chest.",
+            "“Sir, I would be happy to give it to you,” she said politely. “But I must confirm it is the right person. Could you tell me Mr Rao's date of birth?”",
+            "Kishore's smile did not move. “Madam, I do not memorise birthdays.”",
+            "“Then which medicine does he buy at the pharmacy?”",
+            "“I do not follow his health matters.” His voice sharpened. “Madam, this is a waste of time. Hanumantha Rao is an important man. Do not make trouble for yourself.”",
+            "The manager stepped beside Sana without a word. Two waiters turned from the counter.",
+            "Sana kept her voice calm. “It is only a question, sir. If the wallet is his, his family will have the answers.”",
+            "4:58.",
+            "Kishore leaned closer, his tone low and cold. “You do not understand what is inside that wallet.”",
+            "“I understand exactly what is inside it,” Sana said. “A note that says not to give it to you.”"
+          ],
+          "keyTip": "To put someone on the spot means to ask a difficult question suddenly. A polite, simple question can reveal a lie without any argument."
+        },
+        {
+          "heading": "Lavanya",
+          "paragraphs": [
+            "At 5:03, Sana's phone buzzed. “Hello? Is this Sana? I am Lavanya Rao. My father is next door at the pharmacy with me. He realised his wallet was missing, so he called his office to ask if he had left it there.”",
+            "Sana looked at Kishore. His face drained of colour.",
+            "Within minutes, a tall elderly man with a walking stick entered the café, leaning on a young woman's arm.",
+            "“Appa, is that your wallet?”",
+            "“Yes, yes.” Hanumantha Rao's hands shook with relief. “That is mine. Thank you, thank you.”",
+            "He noticed Kishore standing near the table. “Kishore? Why are you here?”",
+            "“I heard you lost your wallet, sir. I came to help.”",
+            "“How kind,” Hanumantha said slowly. “But I only called the office. I did not tell you where I was.”",
+            "Nobody spoke. Kishore adjusted his blazer, muttered something about an urgent meeting, and walked out of the café.",
+            "Sana exhaled. She had not realised she was holding her breath."
+          ],
+          "keyTip": "The old man's one calm line, 'I did not tell you where I was', reveals the lie. Strong stories often end a scene with a quiet, logical clue."
+        },
+        {
+          "heading": "The Brass Key",
+          "paragraphs": [
+            "Hanumantha Rao opened the wallet's small coin pocket and took out a thin brass key.",
+            "“This opens a locker at my bank,” he said. “Inside are the original papers of my company and my land. For months, Kishore has asked me to sign documents. When I refused, he started forging my signature.”",
+            "Lavanya's voice trembled. “We could not prove it. The originals were our only evidence.”",
+            "“I hid the key in my wallet because I trusted no drawer in my office,” the old man said. “Then I lost the wallet. And my only hope was a stranger.”",
+            "He looked at Sana. “Why did you not simply give it to him? He had my card. He knew my name.”",
+            "Sana shrugged. “His story was too smooth. And he knew my name for you, but not your birthday.”",
+            "Lavanya laughed through her tears. “A hidden agenda cannot survive a simple question.”",
+            "The next Monday, the bank opened the locker in front of the police. Kishore Reddy was questioned before noon.",
+            "Sana returned to her desk and her numbers. But every evening, as she walked past the café, she smiled."
+          ],
+          "keyTip": "'A hidden agenda' is a secret motive behind someone's actions. It is a strong phrase for IELTS Speaking Part 3 discussions about politics, business and trust."
+        }
+      ]
+    },
+    {
+      "chapterNumber": 3,
+      "title": "Wrong Number, Right Warning",
+      "chapterImageUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/images/tenmin_ch3.jpg",
+      "learningLesson": "Some of life's most important moments arrive disguised as mistakes. Staying calm and acting quickly can turn a wrong number into a rescue.",
+      "pages": [
+        {
+          "heading": "11:22 p.m.",
+          "paragraphs": [
+            "Arjun was revising IELTS vocabulary in his hostel room in Ameerpet when his phone buzzed with an unknown number.",
+            "His roommate Imran was already asleep, snoring softly under a thin blanket.",
+            "Arjun almost declined the call. Spam, he thought. At this hour, it is always spam.",
+            "But something made him answer.",
+            "“Hello?”",
+            "A woman's voice, old and shaking, came through the line. “Ravi? Ravi beta, thank God. There is a smell in the kitchen... I cannot think properly...”",
+            "Arjun frowned. “Aunty, I think you have the wrong number.”",
+            "“Please do not hang up.” Her breathing was heavy. “The smell is very strong. My head is spinning.”",
+            "Arjun froze. He glanced at the clock. 11:24."
+          ],
+          "keyTip": "Starting a chapter with an exact time creates immediate urgency. This technique works well in thrillers and in IELTS Speaking narratives."
+        },
+        {
+          "heading": "Not Ravi",
+          "paragraphs": [
+            "For a moment, Arjun wondered if it was a prank. A strange number, a stranger's voice, a story about a smell. It could be anything.",
+            "But the woman's breathing was too real to ignore.",
+            "“Aunty, listen to me carefully. Are you in your kitchen?”",
+            "“I was making tea. The stove did not light, and then the smell came.”",
+            "Gas, Arjun realised. A gas leak.",
+            "His heart began to race, but he forced himself to keep a level head.",
+            "“Aunty, do not light a match. Do not touch any switch, not even the fan. Open the windows if you can reach them, then walk out of the house.”",
+            "“I cannot find the door. My eyes are heavy.”",
+            "“Stay on the phone with me. Tell me where you live. Quickly, please.”",
+            "“Shanti Nagar... Lane 4... near the Hanuman temple with the blue gate.”",
+            "Arjun grabbed a pen and wrote it on his palm. 11:27."
+          ],
+          "keyTip": "'Keep a level head' describes calm thinking in a crisis. It is a common collocation in IELTS Reading passages about leadership and emergencies."
+        },
+        {
+          "heading": "Two Phones",
+          "paragraphs": [
+            "“Imran! Wake up!” Arjun hissed, shaking his roommate's shoulder with one hand while holding his phone with the other.",
+            "“What... what is happening?”",
+            "“Gas leak. An old woman. Call 112 right now. Shanti Nagar, Lane 4, near the Hanuman temple with the blue gate.”",
+            "Imran was awake in a second. He grabbed his phone and dialled.",
+            "Arjun turned back to the call. “Aunty, are you still there?”",
+            "“Yes, beta... I am by the window now.”",
+            "“Good. Open it. Can you see anything outside?”",
+            "A short silence. “I can see the lamp at the temple. And a boy on a scooter.”",
+            "“Shout to him. Tell him to call for help. Anyone.”",
+            "In the background, Imran was repeating the address into his phone, spelling out each word. “Yes, sir. Yes. An elderly lady, alone. Please hurry.”",
+            "11:31. Imran raised the alarm. Arjun kept her talking."
+          ],
+          "keyTip": "To raise the alarm means to warn others of danger. A great phrase for describing citizens, workers or neighbours acting responsibly."
+        },
+        {
+          "heading": "The Blue Gate",
+          "imageUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/images/tenmin_ch3_p4.jpg",
+          "paragraphs": [
+            "“Aunty, are you outside yet?”",
+            "“I am at the door. It is stuck.”",
+            "“Pull the latch upwards, then push. Slowly.”",
+            "A metallic click came through the phone, followed by the creak of an old door.",
+            "“It opened!” she gasped. “Oh, I can breathe, beta. I can breathe.”",
+            "And then, faintly, Arjun heard a siren.",
+            "It grew louder, then louder still, until it drowned out her voice. A man's voice, deep and firm, shouted from somewhere nearby: “Madam, move away from the house! Everyone stay back!”",
+            "“They are here,” she whispered. “The fire engine is here.”",
+            "“Go with them, Aunty. Let them check the kitchen.”",
+            "“Who are you, beta?” Her voice was breaking now.",
+            "“I am Arjun.”",
+            "“Not Ravi?”",
+            "Arjun smiled, tears blurring his eyes. “No, Aunty. Not Ravi.”",
+            "The line went quiet. Imran stood beside him, still holding his phone, staring.",
+            "The fire officer would later say the leak had been serious. A single spark, a single switch, and the whole lane could have been in danger. The call had come in the nick of time."
+          ],
+          "keyTip": "'In the nick of time' means just before it is too late. Use it to describe rescues, deadlines and lucky arrivals in IELTS Speaking Part 2."
+        },
+        {
+          "heading": "The Sunday Call",
+          "paragraphs": [
+            "The next morning, Arjun's phone buzzed again with the same unknown number.",
+            "“Arjun beta? It is Kamala Aunty. I am safe. I wanted to say thank you.”",
+            "“How did you reach me, Aunty?”",
+            "She laughed softly. “My son Ravi lives in Canada. When he changed his number last year, I saved it wrongly. One digit is different. For months, I could not reach him. That night, I pressed his name without checking.”",
+            "Arjun glanced at the number on his screen. It was almost the same as Ravi's, only one digit apart.",
+            "“A wrong number saved my life,” she said. “Or maybe the right number found me.”",
+            "They talked for ten minutes. Then she asked, “May I call you again, beta? Only on Sundays?”",
+            "“Of course, Aunty. Any day you like.”",
+            "Every Sunday evening after that, his phone rang. “Wrong number again,” she would joke. Arjun always answered with the same words.",
+            "“Not wrong at all, Aunty. Not wrong at all.”",
+            "The night he almost declined an unknown call became the night he understood something important. A mistake can be a blessing in disguise, if you answer it with kindness."
+          ],
+          "keyTip": "'A blessing in disguise' is an idiom for something that seems bad at first but proves good. Use it in IELTS Speaking Part 2 when you describe an unexpected event that changed your life."
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "In Chapter 1, why did Karthik take the bag to the constable instead of opening it?",
+      "options": [
+        "He wanted to keep the money for himself.",
+        "He did not want to take a risk and wanted it checked properly.",
+        "He was told to do so by the stranger.",
+        "He was already late for his interview."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "What did the constable find inside the bag in Chapter 1?",
+      "options": [
+        "A laptop and some books.",
+        "A broken phone and a train ticket.",
+        "A cloth pouch with cash, a hospital file and a ringing phone.",
+        "Some jewellery and a handwritten note."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Why had Ramesh left his bag with Karthik?",
+      "options": [
+        "He wanted to test Karthik's honesty.",
+        "The washroom was locked and he could not carry the money inside.",
+        "He planned to rob Karthik.",
+        "He had forgotten the bag on the bench."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "What did the yellow note in the wallet warn Sana about?",
+      "options": [
+        "Not to open the wallet.",
+        "Not to give it to Kishore, even if he said he was sent.",
+        "To call the police immediately.",
+        "To hand it to the café manager."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "How did Sana test whether the stranger was telling the truth?",
+      "options": [
+        "She asked him to show his identity card.",
+        "She asked simple questions only the real family would know.",
+        "She called the police on the spot.",
+        "She told him the café was closed."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "What did the brass key in the wallet open?",
+      "options": [
+        "A safe at Kishore's office.",
+        "A locker holding the original company and land papers.",
+        "A drawer in the café.",
+        "Hanumantha Rao's home."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Why did the woman call Arjun in Chapter 3?",
+      "options": [
+        "She wanted to sell him something.",
+        "She had saved her son's number wrongly and dialled a wrong number.",
+        "She was a neighbour who knew him.",
+        "She was calling the fire department."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "How did Arjun help the old woman in the gas leak?",
+      "options": [
+        "He rushed to her house in a taxi.",
+        "He kept her talking, guided her out and had Imran call the emergency number.",
+        "He told her to light a candle.",
+        "He asked her to call her neighbours later."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "What does the idiom 'in the nick of time' mean?",
+      "options": [
+        "Very slowly.",
+        "Just before it is too late.",
+        "After a long delay.",
+        "Exactly at midnight."
+      ],
+      "correctIndex": 1
+    }
+  ]
+}
