@@ -5,5 +5,12 @@
     "category": "Fictional Stories",
     "coverImageUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/images/secrets_cover.jpg",
     "bookJsonUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/books/secrets_we_leave_behind.json"
+  },
+  {
+    "id": "book_02_ten_minutes_to_decide",
+    "title": "Ten Minutes to Decide",
+    "category": "Fictional Stories",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/images/tenmin_cover.jpg",
+    "bookJsonUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/books/ten_minutes_to_decide.json"
   }
 ]
