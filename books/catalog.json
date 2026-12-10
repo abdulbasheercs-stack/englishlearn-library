@@ -12,5 +12,12 @@
     "category": "Fictional Stories",
     "coverImageUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/images/tenmin_cover.jpg",
     "bookJsonUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/books/ten_minutes_to_decide.json"
+  },
+  {
+    "id": "book_03_words_that_win",
+    "title": "Phrase Guide Book - Words That Win",
+    "category": "Phrase Guides",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/images/words_win_cover.jpg",
+    "bookJsonUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/books/words_that_win.json"
   }
 ]
