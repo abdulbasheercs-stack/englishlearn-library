@@ -1,0 +1,1124 @@
+{
+  "id": "book_03_words_that_win",
+  "title": "Phrase Guide Book - Words That Win",
+  "subtitle": "45 Polite, Natural Phrases Native Speakers Use",
+  "category": "Phrase Guides",
+  "bandLevel": "Band 8+",
+  "author": "Lexicon Editorial Press",
+  "readMinutes": 22,
+  "coverImageUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/images/words_win_cover.jpg",
+  "coverDescription": "Learn 45 polite and natural phrases that native speakers use every day, from disagreeing respectfully to apologising, thanking and speaking smoothly. One phrase per page, with meaning, usage and a short dialogue.",
+  "learningLesson": "Powerful English is not about difficult words. It is about the right phrase, in the right tone, at the right moment.",
+  "highlights": [
+    {
+      "phrase": "I see where you're coming from, but...",
+      "type": "phrase",
+      "meaning": "A polite way to show you understand someone's view before you disagree. Use it when you understand the other person's view but still disagree, at work or in a discussion.",
+      "telugu": "మీరు చెప్పేది నాకు అర్థమైంది, కానీ...",
+      "hindi": "हिन्दी: मैं आपकी बात समझता हूँ, लेकिन... / اردو: میں آپ کی بات سمجھتا ہوں، لیکن... (Roman: Main aapki baat samajhta hoon, lekin... - pehle samajhna, phir apni baat rakhna)",
+      "example": "1) I see where you're coming from, but the budget is too tight.\n2) I see where you're coming from, but we should wait for the results."
+    },
+    {
+      "phrase": "With respect, I see it differently.",
+      "type": "phrase",
+      "meaning": "A formal and respectful way to say you disagree. Use it in meetings, interviews and debates, especially with seniors.",
+      "telugu": "గౌరవంగా చెబుతున్నాను, నా అభిప్రాయం వేరు.",
+      "hindi": "हिन्दी: आदर के साथ, मेरी राय अलग है। / اردو: احترام کے ساتھ، میری رائے مختلف ہے۔ (Roman: Adab ke saath, meri raay alag hai - izzat se ikhtilaaf karna)",
+      "example": "1) With respect, I see it differently; the data points the other way.\n2) With respect, I see it differently, especially about the timeline."
+    },
+    {
+      "phrase": "That's a fair point, although...",
+      "type": "phrase",
+      "meaning": "To accept part of someone's argument while adding another view. Use it when you accept part of someone's argument and then add another side.",
+      "telugu": "మీ మాట సరైనదే, అయితే...",
+      "hindi": "हिन्दी: आपकी बात ठीक है, हालाँकि... / اردو: آپ کی بات درست ہے، البتہ... (Roman: Aapki baat theek hai, haalaanki... - aadhi baat maan kar apni baat jodna)",
+      "example": "1) That's a fair point, although it may cost more than we expect.\n2) That's a fair point, although not everyone will agree."
+    },
+    {
+      "phrase": "I'm not entirely convinced.",
+      "type": "phrase",
+      "meaning": "A soft way to say you doubt something without rejecting it fully. Use it when you need more proof before you agree.",
+      "telugu": "నాకు పూర్తిగా నమ్మకం కలగలేదు.",
+      "hindi": "हिन्दी: मुझे पूरा यकीन नहीं है। / اردو: مجھے پورا یقین نہیں ہے۔ (Roman: Mujhe poora yakeen nahi hai - shak hai lekin inkaar nahi)",
+      "example": "1) I'm not entirely convinced that the new plan will work.\n2) I'm not entirely convinced; could we test it first?"
+    },
+    {
+      "phrase": "I take a slightly different view.",
+      "type": "phrase",
+      "meaning": "A gentle way to introduce your own opinion. Use it to introduce your own opinion gently.",
+      "telugu": "నా అభిప్రాయం కొంచెం భిన్నంగా ఉంది.",
+      "hindi": "हिन्दी: मेरी सोच थोड़ी अलग है। / اردو: میری سوچ تھوڑی مختلف ہے۔ (Roman: Meri soch thodi alag hai - narmi se apni raay batana)",
+      "example": "1) I take a slightly different view on how the project should start.\n2) I take a slightly different view, if you don't mind me saying so."
+    },
+    {
+      "phrase": "It seems to me that...",
+      "type": "phrase",
+      "meaning": "Used to give an opinion in a careful, non-aggressive way. Use it to give an opinion without sounding too sure.",
+      "telugu": "నాకు అనిపిస్తోంది...",
+      "hindi": "हिन्दी: मुझे लगता है कि... / اردو: مجھے لگتا ہے کہ... (Roman: Mujhe lagta hai ki... - apni baat narmi se kehna)",
+      "example": "1) It seems to me that the schedule is too ambitious.\n2) It seems to me that customers want faster delivery."
+    },
+    {
+      "phrase": "To a certain extent,",
+      "type": "phrase",
+      "meaning": "Used to say something is partly true, not completely. Use it when something is partly true, not completely.",
+      "telugu": "కొంత వరకు,",
+      "hindi": "हिन्दी: एक हद तक, / اردو: ایک حد تک، (Roman: Ek had tak - poori tarah nahi, kuch hissa sach)",
+      "example": "1) To a certain extent, he is right about the risks.\n2) To a certain extent, technology has made life easier."
+    },
+    {
+      "phrase": "As far as I can tell,",
+      "type": "phrase",
+      "meaning": "Used when you are giving your best understanding but are not fully sure. Use it when you give your best understanding but are not fully sure.",
+      "telugu": "నాకు తెలిసినంత వరకు,",
+      "hindi": "हिन्दी: मेरी जानकारी के मुताबिक, / اردو: میری معلومات کے مطابق، (Roman: Meri jaankari ke mutabiq - jo mujhe pata hai uske hisaab se)",
+      "example": "1) As far as I can tell, the report has no serious errors.\n2) As far as I can tell, the shop opens at nine."
+    },
+    {
+      "phrase": "More often than not,",
+      "type": "phrase",
+      "meaning": "Used to say something happens in most cases. Use it to say that something happens in most cases.",
+      "telugu": "చాలా సార్లు,",
+      "hindi": "हिन्दी: अक्सर, / اردو: اکثر، (Roman: Aksar - zyada tar maamlon mein)",
+      "example": "1) More often than not, delays are caused by poor planning.\n2) More often than not, students learn faster in small groups."
+    },
+    {
+      "phrase": "It could be argued that...",
+      "type": "phrase",
+      "meaning": "A formal way to present a possible point of view without saying it is your own. Use it to present a possible view without saying it is only yours. It is common in essays and debates.",
+      "telugu": "... అని వాదించవచ్చు",
+      "hindi": "हिन्दी: यह कहा जा सकता है कि... / اردو: یہ کہا جا سکتا ہے کہ... (Roman: Yeh kaha ja sakta hai ki... - ek mumkin nazariya pesh karna)",
+      "example": "1) It could be argued that online classes are more flexible.\n2) It could be argued that the decision was made too quickly."
+    },
+    {
+      "phrase": "In my view,",
+      "type": "phrase",
+      "meaning": "A clear and polite way to start your opinion. Use it to begin your opinion clearly and politely.",
+      "telugu": "నా దృష్టిలో,",
+      "hindi": "हिन्दी: मेरी नज़र में, / اردو: میری نظر میں، (Roman: Meri nazar mein - meri raay mein)",
+      "example": "1) In my view, public transport should be cheaper.\n2) In my view, the first draft was stronger."
+    },
+    {
+      "phrase": "From my perspective,",
+      "type": "phrase",
+      "meaning": "Used to show that you are speaking from your own point of view. Use it to show you are speaking from your own point of view.",
+      "telugu": "నా కోణం నుండి,",
+      "hindi": "हिन्दी: मेरे नज़रिए से, / اردو: میرے نقطۂ نظر سے، (Roman: Mere nazariye se - meri soch ke hisaab se)",
+      "example": "1) From my perspective, the offer is fair.\n2) From my perspective, the change came too late."
+    },
+    {
+      "phrase": "I'm inclined to think that...",
+      "type": "phrase",
+      "meaning": "Used when you lean towards an opinion but are not completely certain. Use it when you lean towards an opinion but are not completely certain.",
+      "telugu": "నేను ఇలా అనుకోవడానికి మొగ్గు చూపుతాను...",
+      "hindi": "हिन्दी: मेरा झुकाव इस ओर है कि... / اردو: میرا رجحان اس طرف ہے کہ... (Roman: Mera jhukaav is taraf hai ki... - kisi baat ki taraf jhukna lekin pakka nahi)",
+      "example": "1) I'm inclined to think that the first plan was better.\n2) I'm inclined to think that he made an honest mistake."
+    },
+    {
+      "phrase": "What's your take on this?",
+      "type": "phrase",
+      "meaning": "A friendly way to ask for someone's opinion. Use it to ask a friend or colleague for their opinion in a friendly way.",
+      "telugu": "దీని గురించి మీ అభిప్రాయం ఏమిటి?",
+      "hindi": "हिन्दी: इस बारे में आपकी क्या राय है? / اردو: اس بارے میں آپ کی کیا رائے ہے؟ (Roman: Is baare mein aapki kya raay hai - kisi ki soch poochna)",
+      "example": "1) What's your take on this proposal?\n2) What's your take on the new rules?"
+    },
+    {
+      "phrase": "I'd say that...",
+      "type": "phrase",
+      "meaning": "A soft and natural way to give an opinion or estimate. Use it to give an opinion or an estimate in a soft, natural way.",
+      "telugu": "నేను చెప్పాలంటే...",
+      "hindi": "हिन्दी: मैं यह कहूँगा कि... / اردو: میں یہ کہوں گا کہ... (Roman: Main yeh kahunga ki... - andaaza ya raay narmi se dena)",
+      "example": "1) I'd say that the workshop was very useful.\n2) I'd say that it will take about two weeks."
+    },
+    {
+      "phrase": "Would you mind if I...?",
+      "type": "phrase",
+      "meaning": "A very polite way to ask for permission. Use it to ask permission very politely.",
+      "telugu": "నేను ... చేస్తే మీకు అభ్యంతరమా?",
+      "hindi": "हिन्दी: क्या आपको ऐतराज़ होगा अगर मैं...? / اردو: کیا آپ کو اعتراض ہوگا اگر میں...؟ (Roman: Kya aapko aitraaz hoga agar main...? - ijaazat bahut tameez se maangna)",
+      "example": "1) Would you mind if I opened the window?\n2) Would you mind if I joined you for lunch?"
+    },
+    {
+      "phrase": "I was wondering if you could...",
+      "type": "phrase",
+      "meaning": "A polite and indirect way to make a request. Use it to make a request in a polite, indirect way.",
+      "telugu": "మీరు ... చేయగలరా అని ఆలోచిస్తున్నాను",
+      "hindi": "हिन्दी: मैं सोच रहा था कि क्या आप... / اردو: میں سوچ رہا تھا کہ کیا آپ... (Roman: Main soch raha tha ki kya aap... - madad narmi se maangna)",
+      "example": "1) I was wondering if you could review my application.\n2) I was wondering if you could send me the notes."
+    },
+    {
+      "phrase": "I'm afraid I won't be able to...",
+      "type": "phrase",
+      "meaning": "A polite way to refuse or say you cannot do something. Use it to refuse or to say you cannot do something, politely.",
+      "telugu": "క్షమించండి, నేను ... చేయలేను",
+      "hindi": "हिन्दी: माफ़ कीजिए, मैं नहीं कर पाऊँगा... / اردو: معاف کیجیے، میں نہیں کر پاؤں گا... (Roman: Maaf kijiye, main nahi kar paunga... - tameez se mana karna)",
+      "example": "1) I'm afraid I won't be able to attend the meeting.\n2) I'm afraid I won't be able to finish it today."
+    },
+    {
+      "phrase": "Unfortunately, that isn't possible at the moment.",
+      "type": "phrase",
+      "meaning": "A formal and polite way to say no for now. Use it in shops, offices and customer service to say no for now.",
+      "telugu": "దురదృష్టవశాత్తు, ప్రస్తుతం అది సాధ్యం కాదు.",
+      "hindi": "हिन्दी: अफ़सोस, अभी यह मुमकिन नहीं है। / اردو: افسوس، ابھی یہ ممکن نہیں ہے۔ (Roman: Afsos, abhi yeh mumkin nahi hai - abhi nahi, baad mein ho sakta hai)",
+      "example": "1) Unfortunately, that isn't possible at the moment; we are fully booked.\n2) Unfortunately, that isn't possible at the moment, but we can try next week."
+    },
+    {
+      "phrase": "I'd rather not, if that's alright.",
+      "type": "phrase",
+      "meaning": "A gentle way to say you prefer not to do something. Use it when you prefer not to do something and want to say it gently.",
+      "telugu": "మీకు అభ్యంతరం లేకపోతే నేను వద్దనుకుంటున్నాను.",
+      "hindi": "हिन्दी: अगर ठीक हो तो मैं नहीं करना चाहूँगा। / اردو: اگر ٹھیک ہو تو میں نہیں کرنا چاہوں گا۔ (Roman: Agar theek ho to main nahi karna chahunga - narmi se mana karna)",
+      "example": "1) I'd rather not, if that's alright; I'm quite tired.\n2) I'd rather not discuss it, if that's alright."
+    },
+    {
+      "phrase": "I sincerely apologise for...",
+      "type": "phrase",
+      "meaning": "A formal and honest way to say sorry. Use it for a serious, formal apology in emails and at work.",
+      "telugu": "... కు నేను హృదయపూర్వకంగా క్షమాపణ చెబుతున్నాను",
+      "hindi": "हिन्दी: मैं दिल से माफ़ी चाहता हूँ... / اردو: میں دل سے معافی چاہتا ہوں... (Roman: Main dil se maafi chahta hoon... - sachchi aur formal maafi)",
+      "example": "1) I sincerely apologise for the delay in my reply.\n2) I sincerely apologise for any confusion I caused."
+    },
+    {
+      "phrase": "That's entirely my fault.",
+      "type": "phrase",
+      "meaning": "To fully accept responsibility for a mistake. Use it to fully accept responsibility for a mistake.",
+      "telugu": "ఇది పూర్తిగా నా తప్పు.",
+      "hindi": "हिन्दी: यह पूरी तरह मेरी गलती है। / اردو: یہ پوری طرح میری غلطی ہے۔ (Roman: Yeh poori tarah meri galti hai - zimmedaari poori maan lena)",
+      "example": "1) That's entirely my fault; I sent the wrong file.\n2) That's entirely my fault, and I will fix it today."
+    },
+    {
+      "phrase": "I should have checked first.",
+      "type": "phrase",
+      "meaning": "To admit that you could have prevented a mistake. Use it to admit that you could have prevented the mistake.",
+      "telugu": "నేను ముందుగా చూసుకోవాల్సింది.",
+      "hindi": "हिन्दी: मुझे पहले जाँच लेना चाहिए था। / اردو: مجھے پہلے جانچ لینا چاہیے تھا۔ (Roman: Mujhe pehle check karna chahiye tha - apni laaparwahi maan lena)",
+      "example": "1) I should have checked first before booking the tickets.\n2) I should have checked first; I'm sorry for the trouble."
+    },
+    {
+      "phrase": "Please accept my apologies.",
+      "type": "phrase",
+      "meaning": "A polite and formal way to say sorry. Use it in formal emails and spoken apologies.",
+      "telugu": "దయచేసి నా క్షమాపణలు అంగీకరించండి.",
+      "hindi": "हिन्दी: मेरी माफ़ी कबूल कीजिए। / اردو: میری معذرت قبول کیجیے۔ (Roman: Meri maafi qubool kijiye - adab se maafi maangna)",
+      "example": "1) Please accept my apologies for missing your call.\n2) Please accept my apologies for the inconvenience."
+    },
+    {
+      "phrase": "I'll make sure it doesn't happen again.",
+      "type": "phrase",
+      "meaning": "A promise to prevent the same mistake in future. Use it after an apology to promise it will not be repeated.",
+      "telugu": "ఇది మళ్ళీ జరగకుండా చూసుకుంటాను.",
+      "hindi": "हिन्दी: मैं यक़ीनी बनाऊँगा कि ऐसा दोबारा न हो। / اردو: میں یقینی بناؤں گا کہ ایسا دوبارہ نہ ہو۔ (Roman: Main yakeeni banaunga ki aisa dobara na ho - galti na dohrane ka wada)",
+      "example": "1) I'm sorry about the error; I'll make sure it doesn't happen again.\n2) I'll make sure it doesn't happen again, I promise."
+    },
+    {
+      "phrase": "Could you elaborate on that?",
+      "type": "phrase",
+      "meaning": "A polite way to ask someone to give more details. Use it to ask someone to explain a point in more detail.",
+      "telugu": "మీరు దీన్ని కొంచెం వివరించగలరా?",
+      "hindi": "हिन्दी: क्या आप इसे थोड़ा विस्तार से बता सकते हैं? / اردو: کیا آپ اسے تھوڑی تفصیل سے بتا سکتے ہیں؟ (Roman: Kya aap ise thoda vistaar se bata sakte hain? - aur jaankari maangna)",
+      "example": "1) Could you elaborate on that last point?\n2) Could you elaborate on your plan for next month?"
+    },
+    {
+      "phrase": "Just to clarify,",
+      "type": "phrase",
+      "meaning": "Used before you check or explain something to avoid confusion. Use it before you check something to avoid confusion.",
+      "telugu": "స్పష్టత కోసం,",
+      "hindi": "हिन्दी: सिर्फ़ साफ़ करने के लिए, / اردو: صرف وضاحت کے لیے، (Roman: Sirf saaf karne ke liye - galatfehmi se bachne ke liye)",
+      "example": "1) Just to clarify, the deadline is Friday, not Thursday.\n2) Just to clarify, are we meeting at the office?"
+    },
+    {
+      "phrase": "Correct me if I'm wrong, but...",
+      "type": "phrase",
+      "meaning": "A polite way to say what you believe while allowing for a mistake. Use it to say what you believe while allowing that you could be mistaken.",
+      "telugu": "నేను తప్పు అయితే సరిదిద్దండి, కానీ...",
+      "hindi": "हिन्दी: अगर मैं गलत हूँ तो सुधार दीजिए, लेकिन... / اردو: اگر میں غلط ہوں تو درست کر دیجیے، لیکن... (Roman: Agar main galat hoon to sudhaar dijiye, lekin... - apni baat naram andaaz mein kehna)",
+      "example": "1) Correct me if I'm wrong, but the fee was higher last year.\n2) Correct me if I'm wrong, but this was due yesterday."
+    },
+    {
+      "phrase": "What do you mean by...?",
+      "type": "phrase",
+      "meaning": "Used to ask someone to explain the meaning of a word or idea. Use it to ask the meaning of a word or idea.",
+      "telugu": "... అంటే మీ ఉద్దేశం ఏమిటి?",
+      "hindi": "हिन्दी: आपका मतलब ... से क्या है? / اردو: آپ کا مطلب ... سے کیا ہے؟ (Roman: Aapka matlab ... se kya hai? - kisi lafz ka matlab poochna)",
+      "example": "1) What do you mean by 'flexible hours'?\n2) What do you mean by a basic version?"
+    },
+    {
+      "phrase": "Let me rephrase that.",
+      "type": "phrase",
+      "meaning": "Used when you want to say the same thing in a clearer way. Use it when you want to say the same thing in a clearer or kinder way.",
+      "telugu": "నేను దీన్ని మరో విధంగా చెబుతాను.",
+      "hindi": "हिन्दी: मैं इसे दूसरे तरीके से कहता हूँ। / اردو: میں اسے دوسرے طریقے سے کہتا ہوں۔ (Roman: Main ise doosre tareeke se kehta hoon - baat ko behtar andaaz mein kehna)",
+      "example": "1) Let me rephrase that; I did not mean to sound rude.\n2) Let me rephrase that so it is easier to understand."
+    },
+    {
+      "phrase": "That must have been difficult.",
+      "type": "phrase",
+      "meaning": "Used to show you understand someone's hard experience. Use it to show you understand someone's hard experience.",
+      "telugu": "అది చాలా కష్టంగా ఉండి ఉంటుంది.",
+      "hindi": "हिन्दी: यह बहुत मुश्किल रहा होगा। / اردو: یہ بہت مشکل رہا ہوگا۔ (Roman: Yeh bahut mushkil raha hoga - dusre ki takleef samajhna)",
+      "example": "1) That must have been difficult for your whole family.\n2) That must have been difficult, and you handled it well."
+    },
+    {
+      "phrase": "I can only imagine how you feel.",
+      "type": "phrase",
+      "meaning": "Used when you care but have not had the same experience. Use it when you care but have not been through the same thing.",
+      "telugu": "మీ బాధ ఎంతో నేను ఊహించగలను.",
+      "hindi": "हिन्दी: मैं बस अंदाज़ा लगा सकता हूँ कि आप कैसा महसूस कर रहे हैं। / اردو: میں بس اندازہ لگا سکتا ہوں کہ آپ کیسا محسوس کر رہے ہیں۔ (Roman: Main bas andaaza laga sakta hoon - hamdardi dikhana)",
+      "example": "1) I can only imagine how you feel after such a long wait.\n2) I can only imagine how you feel right now."
+    },
+    {
+      "phrase": "That's perfectly understandable.",
+      "type": "phrase",
+      "meaning": "Used to tell someone their feelings or actions are reasonable. Use it to tell someone that their feelings or actions are reasonable.",
+      "telugu": "అది పూర్తిగా అర్థం చేసుకోదగినదే.",
+      "hindi": "हिन्दी: यह बिल्कुल समझ में आने वाली बात है। / اردو: یہ بالکل سمجھ میں آنے والی بات ہے۔ (Roman: Yeh bilkul samajh aane wali baat hai - kisi ke jazbaat ko sahi maanna)",
+      "example": "1) You are nervous before the exam; that's perfectly understandable.\n2) That's perfectly understandable; anyone would be upset."
+    },
+    {
+      "phrase": "I'm here if you need anything.",
+      "type": "phrase",
+      "meaning": "Used to offer support and let someone know you are available. Use it to offer support and show you are available.",
+      "telugu": "మీకు ఏదైనా అవసరమైతే నేను ఇక్కడే ఉన్నాను.",
+      "hindi": "हिन्दी: कुछ भी चाहिए तो मैं यहीं हूँ। / اردو: کچھ بھی چاہیے تو میں یہیں ہوں۔ (Roman: Kuch bhi chahiye to main yahin hoon - saath dene ka bharosa dena)",
+      "example": "1) Take your time. I'm here if you need anything.\n2) I'm here if you need anything, even late at night."
+    },
+    {
+      "phrase": "Take all the time you need.",
+      "type": "phrase",
+      "meaning": "Used to tell someone there is no pressure to hurry. Use it to tell someone there is no pressure to hurry.",
+      "telugu": "మీకు కావలసినంత సమయం తీసుకోండి.",
+      "hindi": "हिन्दी: जितना वक़्त चाहिए लीजिए। / اردو: جتنا وقت چاہیے لیجیے۔ (Roman: Jitna waqt chahiye lijiye - jaldi na karne ko kehna)",
+      "example": "1) Take all the time you need to decide.\n2) Take all the time you need; we are not in a hurry."
+    },
+    {
+      "phrase": "I really appreciate it.",
+      "type": "phrase",
+      "meaning": "A warm and common way to thank someone sincerely. Use it to thank someone in a warm and sincere way.",
+      "telugu": "నేను దీన్ని నిజంగా అభినందిస్తున్నాను.",
+      "hindi": "हिन्दी: मैं इसकी दिल से क़द्र करता हूँ। / اردو: میں اس کی دل سے قدر کرتا ہوں۔ (Roman: Main iski dil se qadar karta hoon - dil se shukriya)",
+      "example": "1) Thank you for helping me move; I really appreciate it.\n2) I really appreciate it when you reply so quickly."
+    },
+    {
+      "phrase": "That's very thoughtful of you.",
+      "type": "phrase",
+      "meaning": "Used to thank someone for a kind and considerate action. Use it to thank someone for a kind action that shows they care.",
+      "telugu": "మీరు చాలా శ్రద్ధగా ఆలోచించారు.",
+      "hindi": "हिन्दी: यह आपकी बहुत अच्छी सोच है। / اردو: یہ آپ کی بہت اچھی سوچ ہے۔ (Roman: Yeh aapki bahut achhi soch hai - kisi ki parwah ki taareef)",
+      "example": "1) You brought me soup? That's very thoughtful of you.\n2) That's very thoughtful of you to remember my birthday."
+    },
+    {
+      "phrase": "I can't thank you enough.",
+      "type": "phrase",
+      "meaning": "Used when you are extremely grateful for someone's help. Use it when you are extremely grateful for someone's help.",
+      "telugu": "మీకు ఎంత కృతజ్ఞత చెప్పినా తక్కువే.",
+      "hindi": "हिन्दी: मैं आपका शुक्रिया कैसे अदा करूँ। / اردو: میں آپ کا شکریہ کیسے ادا کروں۔ (Roman: Main aapka shukriya kaise ada karoon - bahut zyada ehsaanmand hona)",
+      "example": "1) I can't thank you enough for helping me prepare for my interview.\n2) I can't thank you enough for everything you did."
+    },
+    {
+      "phrase": "It means a great deal to me.",
+      "type": "phrase",
+      "meaning": "Used to show that something is very important and valuable to you. Use it to say that something is very important and valuable to you.",
+      "telugu": "ఇది నాకు ఎంతో విలువైనది.",
+      "hindi": "हिन्दी: यह मेरे लिए बहुत मायने रखता है। / اردو: یہ میرے لیے بہت معنی رکھتا ہے۔ (Roman: Yeh mere liye bahut maayne rakhta hai - kisi baat ki gehri qadar)",
+      "example": "1) Your support means a great deal to me.\n2) It means a great deal to me that you came."
+    },
+    {
+      "phrase": "You did an excellent job.",
+      "type": "phrase",
+      "meaning": "A strong, polite way to praise someone's work. Use it to praise someone's work in a strong, polite way.",
+      "telugu": "మీరు అద్భుతంగా పని చేశారు.",
+      "hindi": "हिन्दी: आपने बहुत शानदार काम किया। / اردو: آپ نے بہت شاندار کام کیا۔ (Roman: Aapne bahut shandaar kaam kiya - kaam ki khulkar taareef)",
+      "example": "1) You did an excellent job on the presentation.\n2) You did an excellent job organising the event."
+    },
+    {
+      "phrase": "Having said that,",
+      "type": "phrase",
+      "meaning": "Used to add a contrasting point after saying something. Use it to add a contrasting point after you have made a statement.",
+      "telugu": "అయినప్పటికీ,",
+      "hindi": "हिन्दी: यह कहने के बाद, / اردو: یہ کہنے کے بعد، (Roman: Yeh kehne ke baad - pichhli baat ke saath ulti baat jodna)",
+      "example": "1) The hotel is cheap. Having said that, it is far from the city.\n2) Having said that, I still think it is worth trying."
+    },
+    {
+      "phrase": "On the other hand,",
+      "type": "phrase",
+      "meaning": "Used to introduce the opposite side or a different point. Use it to introduce the opposite side or a different point.",
+      "telugu": "మరోవైపు,",
+      "hindi": "हिन्दी: दूसरी तरफ़, / اردو: دوسری طرف، (Roman: Doosri taraf - doosra pehlu dikhana)",
+      "example": "1) Cars are convenient. On the other hand, they cause pollution.\n2) On the other hand, working from home can feel lonely."
+    },
+    {
+      "phrase": "To be fair,",
+      "type": "phrase",
+      "meaning": "Used to add a point that makes a criticism less strong. Use it to add a point that makes a criticism less harsh.",
+      "telugu": "న్యాయంగా చెప్పాలంటే,",
+      "hindi": "हिन्दी: इंसाफ़ से कहा जाए तो, / اردو: انصاف سے کہا جائے تو، (Roman: Insaaf se kaha jaye to - doosre ka pehlu bhi dekhna)",
+      "example": "1) He was late. To be fair, the roads were closed.\n2) To be fair, nobody told her about the change."
+    },
+    {
+      "phrase": "As a matter of fact,",
+      "type": "phrase",
+      "meaning": "Used to give extra or surprising information that is true. Use it to give extra or surprising information that is true.",
+      "telugu": "నిజానికి,",
+      "hindi": "हिन्दी: सच कहूँ तो, / اردو: سچ کہوں تو، (Roman: Sach kahun to - sach ya hairaan karne wali baat batana)",
+      "example": "1) As a matter of fact, I have already read that book.\n2) As a matter of fact, I was there yesterday."
+    },
+    {
+      "phrase": "Speaking of which,",
+      "type": "phrase",
+      "meaning": "Used to move to a related topic that was just mentioned. Use it to move to a related topic that was just mentioned.",
+      "telugu": "ఈ మాట వచ్చింది కాబట్టి,",
+      "hindi": "हिन्दी: इसी बात से याद आया, / اردو: اسی بات سے یاد آیا، (Roman: Isi baat se yaad aaya - baat se judi doosri baat shuru karna)",
+      "example": "1) We talked about exams. Speaking of which, when is your test?\n2) Speaking of which, have you booked your tickets?"
+    }
+  ],
+  "chapters": [
+    {
+      "chapterNumber": 0,
+      "title": "Welcome & Contents",
+      "chapterImageUrl": "",
+      "learningLesson": "Good phrases are tools. Learn the situation first, then the words, and you will use them with confidence.",
+      "pages": [
+        {
+          "heading": "Welcome to Words That Win",
+          "paragraphs": [
+            "Native speakers do not sound polished because they use difficult words. They sound polished because they use the right phrase at the right moment.",
+            "This guide gives you 45 polite, natural phrases for disagreeing, giving opinions, making requests, apologising, thanking people and speaking smoothly.",
+            "The phrases are grouped into 9 real-life situations, with 5 phrases in each chapter.",
+            "Every page teaches one phrase. You will find its meaning, when to use it, a short dialogue and a tip with a more casual or more formal alternative.",
+            "At the end of the book there is a short quiz to test what you have learned."
+          ],
+          "keyTip": "How to study: read the dialogue aloud twice, then say the phrase in your own sentence. Aim for one chapter a day, so you finish in 9 days."
+        },
+        {
+          "heading": "Contents",
+          "paragraphs": [
+            "Chapter 1: Polite Disagreement - I see where you're coming from, but... | With respect, I see it differently. | That's a fair point, although... | I'm not entirely convinced. | I take a slightly different view.",
+            "Chapter 2: Hedging & Sounding Careful - It seems to me that... | To a certain extent, | As far as I can tell, | More often than not, | It could be argued that...",
+            "Chapter 3: Giving Your Opinion - In my view, | From my perspective, | I'm inclined to think that... | What's your take on this? | I'd say that...",
+            "Chapter 4: Polite Requests & Refusals - Would you mind if I...? | I was wondering if you could... | I'm afraid I won't be able to... | Unfortunately, that isn't possible at the moment. | I'd rather not, if that's alright.",
+            "Chapter 5: Apologising & Taking Responsibility - I sincerely apologise for... | That's entirely my fault. | I should have checked first. | Please accept my apologies. | I'll make sure it doesn't happen again.",
+            "Chapter 6: Clarifying & Checking Understanding - Could you elaborate on that? | Just to clarify, | Correct me if I'm wrong, but... | What do you mean by...? | Let me rephrase that.",
+            "Chapter 7: Empathy & Support - That must have been difficult. | I can only imagine how you feel. | That's perfectly understandable. | I'm here if you need anything. | Take all the time you need.",
+            "Chapter 8: Thanks & Appreciation - I really appreciate it. | That's very thoughtful of you. | I can't thank you enough. | It means a great deal to me. | You did an excellent job.",
+            "Chapter 9: Natural Connectors (Smooth Speaking) - Having said that, | On the other hand, | To be fair, | As a matter of fact, | Speaking of which,"
+          ],
+          "keyTip": "Tone guide: 'formal' phrases suit meetings, emails and interviews. 'Neutral' and 'polite' phrases suit almost every situation. 'Casual' and 'friendly' phrases suit friends and colleagues you know well."
+        }
+      ]
+    },
+    {
+      "chapterNumber": 1,
+      "title": "Polite Disagreement",
+      "chapterImageUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/images/words_win_ch1.jpg",
+      "learningLesson": "Disagree with respect. First show you have listened, then give your view.",
+      "pages": [
+        {
+          "heading": "I see where you're coming from, but...",
+          "paragraphs": [
+            "Meaning: A polite way to show you understand someone's view before you disagree.",
+            "When to use it: Use it when you understand the other person's view but still disagree, at work or in a discussion.",
+            "Mini dialogue:",
+            "A: We should cancel the event. It is too expensive.",
+            "B: I see where you're coming from, but cancelling would upset our guests.",
+            "A: Hmm, fair enough. Let's check the costs again."
+          ],
+          "keyTip": "More direct: 'I disagree.' More formal: 'I understand your concern; however...' Tone: polite."
+        },
+        {
+          "heading": "With respect, I see it differently.",
+          "paragraphs": [
+            "Meaning: A formal and respectful way to say you disagree.",
+            "When to use it: Use it in meetings, interviews and debates, especially with seniors.",
+            "Mini dialogue:",
+            "A: The new policy is clearly the best option.",
+            "B: With respect, I see it differently. The older plan saved more time.",
+            "A: Interesting. Can you show me the numbers?"
+          ],
+          "keyTip": "More casual: 'I don't really agree.' Keep this one for formal situations. Tone: formal."
+        },
+        {
+          "heading": "That's a fair point, although...",
+          "paragraphs": [
+            "Meaning: To accept part of someone's argument while adding another view.",
+            "When to use it: Use it when you accept part of someone's argument and then add another side.",
+            "Mini dialogue:",
+            "A: Online courses are cheaper.",
+            "B: That's a fair point, although they offer less interaction.",
+            "A: True, that is a trade-off."
+          ],
+          "keyTip": "More casual: 'Yeah, but...' More formal: 'I accept that; nevertheless...' Tone: polite."
+        },
+        {
+          "heading": "I'm not entirely convinced.",
+          "paragraphs": [
+            "Meaning: A soft way to say you doubt something without rejecting it fully.",
+            "When to use it: Use it when you need more proof before you agree.",
+            "Mini dialogue:",
+            "A: This app will double our sales.",
+            "B: I'm not entirely convinced. Do we have any test results?",
+            "A: Not yet, but I can get some."
+          ],
+          "keyTip": "More casual: 'I'm not sure about that.' Stronger: 'I don't believe that.' Tone: polite."
+        },
+        {
+          "heading": "I take a slightly different view.",
+          "paragraphs": [
+            "Meaning: A gentle way to introduce your own opinion.",
+            "When to use it: Use it to introduce your own opinion gently.",
+            "Mini dialogue:",
+            "A: The first chapter is the weakest.",
+            "B: I take a slightly different view. I found it the most useful.",
+            "A: Interesting. Tell me why."
+          ],
+          "keyTip": "More casual: 'I see it a bit differently.' Tone: polite."
+        }
+      ]
+    },
+    {
+      "chapterNumber": 2,
+      "title": "Hedging & Sounding Careful",
+      "chapterImageUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/images/words_win_ch2.jpg",
+      "learningLesson": "Strong English is often careful English. Hedging makes you sound thoughtful, not unsure.",
+      "pages": [
+        {
+          "heading": "It seems to me that...",
+          "paragraphs": [
+            "Meaning: Used to give an opinion in a careful, non-aggressive way.",
+            "When to use it: Use it to give an opinion without sounding too sure.",
+            "Mini dialogue:",
+            "A: Why are our sales falling?",
+            "B: It seems to me that our prices are too high.",
+            "A: That could be the reason."
+          ],
+          "keyTip": "More casual: 'I think...' More formal: 'It would appear that...' Tone: neutral."
+        },
+        {
+          "heading": "To a certain extent,",
+          "paragraphs": [
+            "Meaning: Used to say something is partly true, not completely.",
+            "When to use it: Use it when something is partly true, not completely.",
+            "Mini dialogue:",
+            "A: Is social media bad for teenagers?",
+            "B: To a certain extent, yes, if it replaces sleep.",
+            "A: And when is it helpful?"
+          ],
+          "keyTip": "More casual: 'Sort of.' More formal: 'To some degree,' Tone: neutral."
+        },
+        {
+          "heading": "As far as I can tell,",
+          "paragraphs": [
+            "Meaning: Used when you are giving your best understanding but are not fully sure.",
+            "When to use it: Use it when you give your best understanding but are not fully sure.",
+            "Mini dialogue:",
+            "A: Is the shop open on Sundays?",
+            "B: As far as I can tell, it opens at ten.",
+            "A: Great. I'll check the website too."
+          ],
+          "keyTip": "More casual: 'I think...' More formal: 'To the best of my knowledge,' Tone: neutral."
+        },
+        {
+          "heading": "More often than not,",
+          "paragraphs": [
+            "Meaning: Used to say something happens in most cases.",
+            "When to use it: Use it to say that something happens in most cases.",
+            "Mini dialogue:",
+            "A: Why do projects run late?",
+            "B: More often than not, the plan is unclear at the start.",
+            "A: That makes sense."
+          ],
+          "keyTip": "More casual: 'Usually,' More formal: 'In the majority of cases,' Tone: neutral."
+        },
+        {
+          "heading": "It could be argued that...",
+          "paragraphs": [
+            "Meaning: A formal way to present a possible point of view without saying it is your own.",
+            "When to use it: Use it to present a possible view without saying it is only yours. It is common in essays and debates.",
+            "Mini dialogue:",
+            "A: Is homework useful?",
+            "B: It could be argued that it teaches discipline.",
+            "A: But others say it causes stress."
+          ],
+          "keyTip": "More casual: 'Some people say...' It is already fairly formal. Tone: formal."
+        }
+      ]
+    },
+    {
+      "chapterNumber": 3,
+      "title": "Giving Your Opinion",
+      "chapterImageUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/images/words_win_ch3.jpg",
+      "learningLesson": "A good opinion has a polite opening. These starters make your view clear without sounding harsh.",
+      "pages": [
+        {
+          "heading": "In my view,",
+          "paragraphs": [
+            "Meaning: A clear and polite way to start your opinion.",
+            "When to use it: Use it to begin your opinion clearly and politely.",
+            "Mini dialogue:",
+            "A: Which plan is better?",
+            "B: In my view, the second plan is safer.",
+            "A: Why do you think so?"
+          ],
+          "keyTip": "More casual: 'I think...' More formal: 'In my opinion,' Tone: neutral."
+        },
+        {
+          "heading": "From my perspective,",
+          "paragraphs": [
+            "Meaning: Used to show that you are speaking from your own point of view.",
+            "When to use it: Use it to show you are speaking from your own point of view.",
+            "Mini dialogue:",
+            "A: Was the meeting useful?",
+            "B: From my perspective, it saved us a week of work.",
+            "A: I felt the same."
+          ],
+          "keyTip": "More casual: 'For me,' More formal: 'From my standpoint,' Tone: neutral."
+        },
+        {
+          "heading": "I'm inclined to think that...",
+          "paragraphs": [
+            "Meaning: Used when you lean towards an opinion but are not completely certain.",
+            "When to use it: Use it when you lean towards an opinion but are not completely certain.",
+            "Mini dialogue:",
+            "A: Did he forget on purpose?",
+            "B: I'm inclined to think that it was an honest mistake.",
+            "A: Let's give him a chance."
+          ],
+          "keyTip": "More casual: 'I kind of think...' It is a formal, careful phrase. Tone: formal."
+        },
+        {
+          "heading": "What's your take on this?",
+          "paragraphs": [
+            "Meaning: A friendly way to ask for someone's opinion.",
+            "When to use it: Use it to ask a friend or colleague for their opinion in a friendly way.",
+            "Mini dialogue:",
+            "A: Our manager wants a four-day week. What's your take on this?",
+            "B: I think it could improve focus.",
+            "A: Same here."
+          ],
+          "keyTip": "More formal: 'What is your opinion on this matter?' Tone: casual."
+        },
+        {
+          "heading": "I'd say that...",
+          "paragraphs": [
+            "Meaning: A soft and natural way to give an opinion or estimate.",
+            "When to use it: Use it to give an opinion or an estimate in a soft, natural way.",
+            "Mini dialogue:",
+            "A: How long will it take?",
+            "B: I'd say that it will take about two weeks.",
+            "A: Okay. Please start today."
+          ],
+          "keyTip": "More uncertain: 'I'd guess...' More formal: 'I estimate that...' Tone: neutral."
+        }
+      ]
+    },
+    {
+      "chapterNumber": 4,
+      "title": "Polite Requests & Refusals",
+      "chapterImageUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/images/words_win_ch4.jpg",
+      "learningLesson": "A polite request opens doors, and a polite refusal keeps relationships safe.",
+      "pages": [
+        {
+          "heading": "Would you mind if I...?",
+          "paragraphs": [
+            "Meaning: A very polite way to ask for permission.",
+            "When to use it: Use it to ask permission very politely.",
+            "Mini dialogue:",
+            "A: Would you mind if I opened the window?",
+            "B: Not at all. Go ahead.",
+            "A: Thank you."
+          ],
+          "keyTip": "More casual: 'Can I...?' More formal: 'Would it be acceptable if I...?' Reply 'Not at all' to say yes. Tone: polite."
+        },
+        {
+          "heading": "I was wondering if you could...",
+          "paragraphs": [
+            "Meaning: A polite and indirect way to make a request.",
+            "When to use it: Use it to make a request in a polite, indirect way.",
+            "Mini dialogue:",
+            "A: I was wondering if you could check my CV.",
+            "B: Of course. Send it to me.",
+            "A: Thank you so much."
+          ],
+          "keyTip": "More casual: 'Could you...?' It sounds softer than 'Can you...?' Tone: polite."
+        },
+        {
+          "heading": "I'm afraid I won't be able to...",
+          "paragraphs": [
+            "Meaning: A polite way to refuse or say you cannot do something.",
+            "When to use it: Use it to refuse or to say you cannot do something, politely.",
+            "Mini dialogue:",
+            "A: Can you join us on Sunday?",
+            "B: I'm afraid I won't be able to. I have a family event.",
+            "A: No problem. Maybe next time."
+          ],
+          "keyTip": "More casual: 'Sorry, I can't.' Here 'afraid' means 'sorry', not 'scared'. Tone: polite."
+        },
+        {
+          "heading": "Unfortunately, that isn't possible at the moment.",
+          "paragraphs": [
+            "Meaning: A formal and polite way to say no for now.",
+            "When to use it: Use it in shops, offices and customer service to say no for now.",
+            "Mini dialogue:",
+            "A: Can I get a refund today?",
+            "B: Unfortunately, that isn't possible at the moment. The system is down.",
+            "A: When can I come back?"
+          ],
+          "keyTip": "More casual: 'Sorry, we can't do that right now.' Tone: formal."
+        },
+        {
+          "heading": "I'd rather not, if that's alright.",
+          "paragraphs": [
+            "Meaning: A gentle way to say you prefer not to do something.",
+            "When to use it: Use it when you prefer not to do something and want to say it gently.",
+            "Mini dialogue:",
+            "A: Would you like to sing at the party?",
+            "B: I'd rather not, if that's alright.",
+            "A: Of course. No pressure."
+          ],
+          "keyTip": "More casual: 'I'll pass.' Add 'if that's alright' to stay polite. Tone: polite."
+        }
+      ]
+    },
+    {
+      "chapterNumber": 5,
+      "title": "Apologising & Taking Responsibility",
+      "chapterImageUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/images/words_win_ch5.jpg",
+      "learningLesson": "A good apology is specific and honest. Take responsibility, then promise to improve.",
+      "pages": [
+        {
+          "heading": "I sincerely apologise for...",
+          "paragraphs": [
+            "Meaning: A formal and honest way to say sorry.",
+            "When to use it: Use it for a serious, formal apology in emails and at work.",
+            "Mini dialogue:",
+            "A: Your order arrived late.",
+            "B: I sincerely apologise for the delay.",
+            "A: Thank you. Please check it next time."
+          ],
+          "keyTip": "More casual: 'Sorry about that.' American spelling: 'apologize'. Tone: formal."
+        },
+        {
+          "heading": "That's entirely my fault.",
+          "paragraphs": [
+            "Meaning: To fully accept responsibility for a mistake.",
+            "When to use it: Use it to fully accept responsibility for a mistake.",
+            "Mini dialogue:",
+            "A: The file is empty.",
+            "B: That's entirely my fault. I sent the wrong version.",
+            "A: Please send the correct one."
+          ],
+          "keyTip": "More casual: 'My bad.' It is honest and strong. Tone: neutral."
+        },
+        {
+          "heading": "I should have checked first.",
+          "paragraphs": [
+            "Meaning: To admit that you could have prevented a mistake.",
+            "When to use it: Use it to admit that you could have prevented the mistake.",
+            "Mini dialogue:",
+            "A: The hotel is fully booked.",
+            "B: I should have checked first. I'm sorry.",
+            "A: Let's find another one."
+          ],
+          "keyTip": "More formal: 'I ought to have confirmed it earlier.' Tone: neutral."
+        },
+        {
+          "heading": "Please accept my apologies.",
+          "paragraphs": [
+            "Meaning: A polite and formal way to say sorry.",
+            "When to use it: Use it in formal emails and spoken apologies.",
+            "Mini dialogue:",
+            "A: You missed my call yesterday.",
+            "B: Please accept my apologies. I was in a meeting.",
+            "A: No worries."
+          ],
+          "keyTip": "More casual: 'Sorry about that.' It sounds polite and formal. Tone: formal."
+        },
+        {
+          "heading": "I'll make sure it doesn't happen again.",
+          "paragraphs": [
+            "Meaning: A promise to prevent the same mistake in future.",
+            "When to use it: Use it after an apology to promise it will not be repeated.",
+            "Mini dialogue:",
+            "A: This is the second error this week.",
+            "B: I'll make sure it doesn't happen again.",
+            "A: Thank you. I appreciate that."
+          ],
+          "keyTip": "More formal: 'I will take steps to prevent a repeat.' Tone: neutral."
+        }
+      ]
+    },
+    {
+      "chapterNumber": 6,
+      "title": "Clarifying & Checking Understanding",
+      "chapterImageUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/images/words_win_ch6.jpg",
+      "learningLesson": "Checking understanding is a sign of confidence, not weakness. Ask first and avoid mistakes later.",
+      "pages": [
+        {
+          "heading": "Could you elaborate on that?",
+          "paragraphs": [
+            "Meaning: A polite way to ask someone to give more details.",
+            "When to use it: Use it to ask someone to explain a point in more detail.",
+            "Mini dialogue:",
+            "A: We need to change the process.",
+            "B: Could you elaborate on that?",
+            "A: Yes. The approval step is too slow."
+          ],
+          "keyTip": "More casual: 'Tell me more.' It sounds respectful in meetings. Tone: polite."
+        },
+        {
+          "heading": "Just to clarify,",
+          "paragraphs": [
+            "Meaning: Used before you check or explain something to avoid confusion.",
+            "When to use it: Use it before you check something to avoid confusion.",
+            "Mini dialogue:",
+            "A: The class is at ten.",
+            "B: Just to clarify, is that ten in the morning?",
+            "A: Yes, sharp at ten."
+          ],
+          "keyTip": "Similar: 'Just to be clear,' Tone: neutral."
+        },
+        {
+          "heading": "Correct me if I'm wrong, but...",
+          "paragraphs": [
+            "Meaning: A polite way to say what you believe while allowing for a mistake.",
+            "When to use it: Use it to say what you believe while allowing that you could be mistaken.",
+            "Mini dialogue:",
+            "A: The deadline is next week.",
+            "B: Correct me if I'm wrong, but it was moved to Friday.",
+            "A: You're right. I forgot."
+          ],
+          "keyTip": "More formal: 'If I'm not mistaken,...' Tone: polite."
+        },
+        {
+          "heading": "What do you mean by...?",
+          "paragraphs": [
+            "Meaning: Used to ask someone to explain the meaning of a word or idea.",
+            "When to use it: Use it to ask the meaning of a word or idea.",
+            "Mini dialogue:",
+            "A: We need a flexible plan.",
+            "B: What do you mean by flexible?",
+            "A: One that we can change easily."
+          ],
+          "keyTip": "Keep a friendly tone, or it can sound sharp. Tone: neutral."
+        },
+        {
+          "heading": "Let me rephrase that.",
+          "paragraphs": [
+            "Meaning: Used when you want to say the same thing in a clearer way.",
+            "When to use it: Use it when you want to say the same thing in a clearer or kinder way.",
+            "Mini dialogue:",
+            "A: That sounded rude.",
+            "B: Let me rephrase that. I meant I need more time.",
+            "A: Oh, that's fine."
+          ],
+          "keyTip": "Similar: 'What I meant was...' Tone: neutral."
+        }
+      ]
+    },
+    {
+      "chapterNumber": 7,
+      "title": "Empathy & Support",
+      "chapterImageUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/images/words_win_ch7.jpg",
+      "learningLesson": "People remember how you made them feel. These phrases show you care without giving advice.",
+      "pages": [
+        {
+          "heading": "That must have been difficult.",
+          "paragraphs": [
+            "Meaning: Used to show you understand someone's hard experience.",
+            "When to use it: Use it to show you understand someone's hard experience.",
+            "Mini dialogue:",
+            "A: I waited at the hospital all night.",
+            "B: That must have been difficult.",
+            "A: It was, but he is fine now."
+          ],
+          "keyTip": "More casual: 'Sounds rough.' Tone: polite."
+        },
+        {
+          "heading": "I can only imagine how you feel.",
+          "paragraphs": [
+            "Meaning: Used when you care but have not had the same experience.",
+            "When to use it: Use it when you care but have not been through the same thing.",
+            "Mini dialogue:",
+            "A: I lost my job today.",
+            "B: I can only imagine how you feel.",
+            "A: Thanks for listening."
+          ],
+          "keyTip": "Alternative: 'I'm so sorry you're going through this.' Tone: polite."
+        },
+        {
+          "heading": "That's perfectly understandable.",
+          "paragraphs": [
+            "Meaning: Used to tell someone their feelings or actions are reasonable.",
+            "When to use it: Use it to tell someone that their feelings or actions are reasonable.",
+            "Mini dialogue:",
+            "A: I'm nervous about tomorrow's interview.",
+            "B: That's perfectly understandable.",
+            "A: I hope I do well."
+          ],
+          "keyTip": "More casual: 'That makes sense.' Tone: polite."
+        },
+        {
+          "heading": "I'm here if you need anything.",
+          "paragraphs": [
+            "Meaning: Used to offer support and let someone know you are available.",
+            "When to use it: Use it to offer support and show you are available.",
+            "Mini dialogue:",
+            "A: I'm a bit overwhelmed.",
+            "B: I'm here if you need anything.",
+            "A: That means a lot."
+          ],
+          "keyTip": "More casual: 'Just call me.' Tone: friendly."
+        },
+        {
+          "heading": "Take all the time you need.",
+          "paragraphs": [
+            "Meaning: Used to tell someone there is no pressure to hurry.",
+            "When to use it: Use it to tell someone there is no pressure to hurry.",
+            "Mini dialogue:",
+            "A: I need a minute before I answer.",
+            "B: Take all the time you need.",
+            "A: Thank you. I appreciate it."
+          ],
+          "keyTip": "More casual: 'No rush.' Tone: friendly."
+        }
+      ]
+    },
+    {
+      "chapterNumber": 8,
+      "title": "Thanks & Appreciation",
+      "chapterImageUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/images/words_win_ch8.jpg",
+      "learningLesson": "Specific thanks are stronger than a simple 'thanks'. Say what you appreciate and why.",
+      "pages": [
+        {
+          "heading": "I really appreciate it.",
+          "paragraphs": [
+            "Meaning: A warm and common way to thank someone sincerely.",
+            "When to use it: Use it to thank someone in a warm and sincere way.",
+            "Mini dialogue:",
+            "A: I booked the tickets for you.",
+            "B: I really appreciate it.",
+            "A: Happy to help."
+          ],
+          "keyTip": "More casual: 'Thanks a lot.' Tone: polite."
+        },
+        {
+          "heading": "That's very thoughtful of you.",
+          "paragraphs": [
+            "Meaning: Used to thank someone for a kind and considerate action.",
+            "When to use it: Use it to thank someone for a kind action that shows they care.",
+            "Mini dialogue:",
+            "A: I brought you some tea.",
+            "B: That's very thoughtful of you.",
+            "A: You looked tired."
+          ],
+          "keyTip": "More casual: 'That's so kind of you.' Tone: polite."
+        },
+        {
+          "heading": "I can't thank you enough.",
+          "paragraphs": [
+            "Meaning: Used when you are extremely grateful for someone's help.",
+            "When to use it: Use it when you are extremely grateful for someone's help.",
+            "Mini dialogue:",
+            "A: Did my notes help you?",
+            "B: They did. I can't thank you enough.",
+            "A: Glad to hear that."
+          ],
+          "keyTip": "More casual: 'Thanks so much.' Tone: polite."
+        },
+        {
+          "heading": "It means a great deal to me.",
+          "paragraphs": [
+            "Meaning: Used to show that something is very important and valuable to you.",
+            "When to use it: Use it to say that something is very important and valuable to you.",
+            "Mini dialogue:",
+            "A: I came to your presentation.",
+            "B: It means a great deal to me.",
+            "A: You worked so hard."
+          ],
+          "keyTip": "More casual: 'It means a lot.' Tone: polite."
+        },
+        {
+          "heading": "You did an excellent job.",
+          "paragraphs": [
+            "Meaning: A strong, polite way to praise someone's work.",
+            "When to use it: Use it to praise someone's work in a strong, polite way.",
+            "Mini dialogue:",
+            "A: How was my speech?",
+            "B: You did an excellent job.",
+            "A: Thanks. I was nervous."
+          ],
+          "keyTip": "More casual: 'Great job!' Tone: friendly."
+        }
+      ]
+    },
+    {
+      "chapterNumber": 9,
+      "title": "Natural Connectors (Smooth Speaking)",
+      "chapterImageUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/images/words_win_ch9.jpg",
+      "learningLesson": "Connectors make your speaking smooth. They link ideas so listeners can follow you easily.",
+      "pages": [
+        {
+          "heading": "Having said that,",
+          "paragraphs": [
+            "Meaning: Used to add a contrasting point after saying something.",
+            "When to use it: Use it to add a contrasting point after you have made a statement.",
+            "Mini dialogue:",
+            "A: The course is expensive.",
+            "B: Having said that, the teachers are excellent.",
+            "A: That is a good point."
+          ],
+          "keyTip": "Simple alternatives: 'However,' or 'But'. Tone: neutral."
+        },
+        {
+          "heading": "On the other hand,",
+          "paragraphs": [
+            "Meaning: Used to introduce the opposite side or a different point.",
+            "When to use it: Use it to introduce the opposite side or a different point.",
+            "Mini dialogue:",
+            "A: Living in a city is exciting.",
+            "B: On the other hand, it can be very noisy.",
+            "A: True. I prefer quiet."
+          ],
+          "keyTip": "Similar: 'In contrast,' Tone: neutral."
+        },
+        {
+          "heading": "To be fair,",
+          "paragraphs": [
+            "Meaning: Used to add a point that makes a criticism less strong.",
+            "When to use it: Use it to add a point that makes a criticism less harsh.",
+            "Mini dialogue:",
+            "A: She forgot the meeting again.",
+            "B: To be fair, no one reminded her.",
+            "A: Yes, we should have."
+          ],
+          "keyTip": "More formal: 'In fairness,' Tone: neutral."
+        },
+        {
+          "heading": "As a matter of fact,",
+          "paragraphs": [
+            "Meaning: Used to give extra or surprising information that is true.",
+            "When to use it: Use it to give extra or surprising information that is true.",
+            "Mini dialogue:",
+            "A: Have you read this book?",
+            "B: As a matter of fact, I have it at home.",
+            "A: Can I borrow it?"
+          ],
+          "keyTip": "Simple alternative: 'Actually,' Tone: neutral."
+        },
+        {
+          "heading": "Speaking of which,",
+          "paragraphs": [
+            "Meaning: Used to move to a related topic that was just mentioned.",
+            "When to use it: Use it to move to a related topic that was just mentioned.",
+            "Mini dialogue:",
+            "A: We talked about holidays.",
+            "B: Speaking of which, have you booked your tickets?",
+            "A: Not yet."
+          ],
+          "keyTip": "Similar: 'By the way,' Tone: casual."
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which phrase politely shows you understand someone before you disagree?",
+      "options": [
+        "I see where you're coming from, but...",
+        "That's entirely my fault.",
+        "Speaking of which,",
+        "Take all the time you need."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "When do you say 'As far as I can tell,'?",
+      "options": [
+        "When you are completely sure.",
+        "When you give your best understanding but are not fully sure.",
+        "When you want to refuse.",
+        "When you want to apologise."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "In 'Would you mind if I opened the window?', what does the reply 'Not at all' mean?",
+      "options": [
+        "No, you may not.",
+        "Yes, you may.",
+        "I don't know.",
+        "Please close it."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Which phrase politely says no for now in customer service?",
+      "options": [
+        "Unfortunately, that isn't possible at the moment.",
+        "I'll pass.",
+        "What's your take on this?",
+        "To be fair,"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Which phrase fully accepts responsibility for a mistake?",
+      "options": [
+        "It could be argued that...",
+        "That's entirely my fault.",
+        "On the other hand,",
+        "I'd say that..."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Why do we say 'Correct me if I'm wrong, but...'?",
+      "options": [
+        "To insult someone.",
+        "To say what we believe while allowing that we could be mistaken.",
+        "To end the conversation.",
+        "To thank someone."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Which phrase shows empathy to a friend who lost a job?",
+      "options": [
+        "I can only imagine how you feel.",
+        "Having said that,",
+        "As a matter of fact,",
+        "More often than not,"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "What does 'I can't thank you enough' mean?",
+      "options": [
+        "I do not want to thank you.",
+        "I am extremely grateful.",
+        "Thank you, but not today.",
+        "I forgot to thank you."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Fill in: 'The hotel is cheap. ______, it is far from the city.'",
+      "options": [
+        "Having said that",
+        "Take all the time you need",
+        "I sincerely apologise",
+        "What do you mean by"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Which phrase moves the conversation to a related topic?",
+      "options": [
+        "Speaking of which,",
+        "I'd rather not, if that's alright.",
+        "Just to clarify,",
+        "In my view,"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}
