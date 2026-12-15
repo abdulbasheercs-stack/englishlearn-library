@@ -19,5 +19,12 @@
     "category": "Phrase Guides",
     "coverImageUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/images/words_win_cover.jpg",
     "bookJsonUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/books/words_that_win.json"
+  },
+  {
+    "id": "book_04_grammar_vol1_foundations",
+    "title": "English Grammar Basics - Volume 1: Foundations",
+    "category": "Grammar",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/images/grammar_v1_cover.jpg",
+    "bookJsonUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/books/grammar_vol1_foundations.json"
   }
 ]
