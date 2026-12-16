@@ -26,5 +26,13 @@
     "category": "Grammar",
     "coverImageUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/images/grammar_v1_cover.jpg",
     "bookJsonUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/books/grammar_vol1_foundations.json"
+  },
+  {
+    "id": "book_05_law_vol1_legal_system_courts",
+    "version": 1,
+    "title": "Law Basics & Legal Glossary - Volume 1: The Legal System and Courts",
+    "category": "Law",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/images/law_v1_cover.jpg",
+    "bookJsonUrl": "https://cdn.jsdelivr.net/gh/abdulbasheercs-stack/englishlearn-library@main/books/law_vol1_legal_system_courts.json"
   }
 ]
